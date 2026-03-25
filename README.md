@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👨‍💻 Aayush
 
-<!--
-**aayush-emmanuel/aayush-emmanuel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BTech student passionate about building practical and creative tech projects.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- Python, C++, C#, JavaScript  
+- NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch  
+- Unity (VR Development)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Projects
+- 🧠 EEG Stress Detection (CNN, LSTM, CNN-LSTM)  
+- 🎮 VR Game using Unity  
+- 🐍 Python-based tools & automation
+
+## 📈 Currently
+- Learning DSA  
+- Exploring Machine Learning & Data Science  
+- Preparing for internships  
