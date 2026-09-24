@@ -7,10 +7,6 @@ BTech student passionate about building practical and creative tech projects.
 - NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch  
 - Unity (VR Development)
 
-## 🔬 Projects
-- 🧠 EEG Stress Detection (CNN, LSTM, CNN-LSTM)  
-- 🎮 VR Game using Unity  
-- 🐍 Python-based tools & automation
 
 ## 📈 Currently
 - Learning DSA  
